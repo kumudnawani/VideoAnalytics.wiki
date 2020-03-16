@@ -14,4 +14,5 @@ Welcome to the VideoAnalytics wiki!
 * https://medium.com/deep-learning-turkey/google-colab-free-gpu-tutorial-e113627b9f5d
 
 **Project Document:**
+* https://blog.floydhub.com/structuring-and-planning-your-machine-learning-project/
 * https://docs.google.com/document/d/1Kor5MMIQV-d6F30RAXR9MXwyfWTGoynChJEU9en4NU4/edit#
