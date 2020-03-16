@@ -8,6 +8,7 @@ Welcome to the VideoAnalytics wiki!
 
 **Tensorflow References:**
 * https://www.tensorflow.org/tutorials
+* https://www.tensorflow.org/tfx/tutorials
 * https://towardsdatascience.com/getting-started-with-tensorflow-in-google-colaboratory-9a97458e1014
 * https://medium.com/deep-learning-turkey/google-colab-free-gpu-tutorial-e113627b9f5d
 
