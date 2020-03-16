@@ -1,15 +1,15 @@
 Welcome to the VideoAnalytics wiki!
 
 **OpenCV:**
-https://www.edureka.co/blog/python-opencv-tutorial/
+* https://www.edureka.co/blog/python-opencv-tutorial/
 
 **Video Analytics Guide:**
-https://tryolabs.com/resources/video-analytics-guide/
+* https://tryolabs.com/resources/video-analytics-guide/
 
 **Tensorflow References:**
-https://www.tensorflow.org/tutorials
-https://towardsdatascience.com/getting-started-with-tensorflow-in-google-colaboratory-9a97458e1014
-https://medium.com/deep-learning-turkey/google-colab-free-gpu-tutorial-e113627b9f5d
+* https://www.tensorflow.org/tutorials
+* https://towardsdatascience.com/getting-started-with-tensorflow-in-google-colaboratory-9a97458e1014
+* https://medium.com/deep-learning-turkey/google-colab-free-gpu-tutorial-e113627b9f5d
 
 **Project Document:**
-https://docs.google.com/document/d/1Kor5MMIQV-d6F30RAXR9MXwyfWTGoynChJEU9en4NU4/edit#
+* https://docs.google.com/document/d/1Kor5MMIQV-d6F30RAXR9MXwyfWTGoynChJEU9en4NU4/edit#
