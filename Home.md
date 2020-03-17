@@ -21,5 +21,8 @@ Welcome to the VideoAnalytics wiki!
 * https://www.edureka.co/blog/python-opencv-tutorial/
 * https://docs.opencv.org/master/d9/df8/tutorial_root.html
 
+**Models/Transfer Learning**
+* https://blog.athelas.com/a-brief-history-of-cnns-in-image-segmentation-from-r-cnn-to-mask-r-cnn-34ea83205de4
+
 **Project Document**
 * https://docs.google.com/document/d/1Kor5MMIQV-d6F30RAXR9MXwyfWTGoynChJEU9en4NU4/edit#
