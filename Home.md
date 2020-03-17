@@ -2,6 +2,7 @@ Welcome to the VideoAnalytics wiki!
 
 **Video Analytics Guide:**
 * https://tryolabs.com/resources/video-analytics-guide/
+* https://towardsdatascience.com/detailed-tutorial-build-your-custom-real-time-object-detector-5ade1017fd2d
 
 **Tensorflow References:**
 * https://www.tensorflow.org/tutorials
