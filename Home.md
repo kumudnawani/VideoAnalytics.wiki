@@ -17,6 +17,9 @@ Welcome to the VideoAnalytics wiki!
 * https://cloud.google.com/ai-platform/deep-learning-vm/docs/cloud-marketplace
 * https://colab.research.google.com/notebooks/welcome.ipynb#scrollTo=xitplqMNk_Hc
 
+**Dev Setup**
+* https://code.visualstudio.com/docs/remote/remote-overview
+
 **OpenCV**
 * https://www.edureka.co/blog/python-opencv-tutorial/
 * https://docs.opencv.org/master/d9/df8/tutorial_root.html
