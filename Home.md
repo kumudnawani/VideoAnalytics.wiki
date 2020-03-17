@@ -1,9 +1,5 @@
 Welcome to the VideoAnalytics wiki!
 
-**OpenCV:**
-* https://www.edureka.co/blog/python-opencv-tutorial/
-* https://docs.opencv.org/master/d9/df8/tutorial_root.html
-
 **Video Analytics Guide:**
 * https://tryolabs.com/resources/video-analytics-guide/
 
@@ -13,6 +9,14 @@ Welcome to the VideoAnalytics wiki!
 * https://cloud.google.com/solutions/machine-learning/architecture-for-mlops-using-tfx-kubeflow-pipelines-and-cloud-build
 * https://towardsdatascience.com/getting-started-with-tensorflow-in-google-colaboratory-9a97458e1014
 * https://medium.com/deep-learning-turkey/google-colab-free-gpu-tutorial-e113627b9f5d
+
+**Google Colab**
+* https://cloud.google.com/ai-platform/deep-learning-vm/docs/cloud-marketplace
+* https://colab.research.google.com/notebooks/welcome.ipynb#scrollTo=xitplqMNk_Hc
+
+**OpenCV:**
+* https://www.edureka.co/blog/python-opencv-tutorial/
+* https://docs.opencv.org/master/d9/df8/tutorial_root.html
 
 **Project Document:**
 * https://blog.floydhub.com/structuring-and-planning-your-machine-learning-project/
