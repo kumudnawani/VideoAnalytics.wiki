@@ -23,6 +23,7 @@ Welcome to the VideoAnalytics wiki!
 
 **Models/Transfer Learning**
 * https://blog.athelas.com/a-brief-history-of-cnns-in-image-segmentation-from-r-cnn-to-mask-r-cnn-34ea83205de4
+* https://github.com/tensorflow/models/tree/master/official
 
 **Project Document**
 * https://docs.google.com/document/d/1Kor5MMIQV-d6F30RAXR9MXwyfWTGoynChJEU9en4NU4/edit#
