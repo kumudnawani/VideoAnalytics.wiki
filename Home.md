@@ -1,10 +1,12 @@
 Welcome to the VideoAnalytics wiki!
 
-**Video Analytics Guide:**
+**Video Analytics Guide**
 * https://tryolabs.com/resources/video-analytics-guide/
+* https://blog.floydhub.com/structuring-and-planning-your-machine-learning-project/
+* https://towardsdatascience.com/architecting-a-machine-learning-pipeline-a847f094d1c7
 * https://towardsdatascience.com/detailed-tutorial-build-your-custom-real-time-object-detector-5ade1017fd2d
 
-**Tensorflow References:**
+**Tensorflow References**
 * https://www.tensorflow.org/tutorials
 * https://www.tensorflow.org/tfx/tutorials
 * https://cloud.google.com/solutions/machine-learning/architecture-for-mlops-using-tfx-kubeflow-pipelines-and-cloud-build
@@ -15,10 +17,9 @@ Welcome to the VideoAnalytics wiki!
 * https://cloud.google.com/ai-platform/deep-learning-vm/docs/cloud-marketplace
 * https://colab.research.google.com/notebooks/welcome.ipynb#scrollTo=xitplqMNk_Hc
 
-**OpenCV:**
+**OpenCV**
 * https://www.edureka.co/blog/python-opencv-tutorial/
 * https://docs.opencv.org/master/d9/df8/tutorial_root.html
 
-**Project Document:**
-* https://blog.floydhub.com/structuring-and-planning-your-machine-learning-project/
+**Project Document**
 * https://docs.google.com/document/d/1Kor5MMIQV-d6F30RAXR9MXwyfWTGoynChJEU9en4NU4/edit#
