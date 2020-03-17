@@ -2,6 +2,7 @@ Welcome to the VideoAnalytics wiki!
 
 **OpenCV:**
 * https://www.edureka.co/blog/python-opencv-tutorial/
+* https://docs.opencv.org/master/d9/df8/tutorial_root.html
 
 **Video Analytics Guide:**
 * https://tryolabs.com/resources/video-analytics-guide/
