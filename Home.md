@@ -5,6 +5,7 @@ Welcome to the VideoAnalytics wiki!
 * https://blog.floydhub.com/structuring-and-planning-your-machine-learning-project/
 * https://towardsdatascience.com/architecting-a-machine-learning-pipeline-a847f094d1c7
 * https://towardsdatascience.com/detailed-tutorial-build-your-custom-real-time-object-detector-5ade1017fd2d
+* https://wso2.com/whitepapers/innovating-with-video-analytics-technologies-and-use-cases/
 
 **Tensorflow References**
 * https://www.tensorflow.org/tutorials
