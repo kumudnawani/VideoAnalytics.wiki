@@ -21,6 +21,7 @@ Welcome to the VideoAnalytics wiki!
 **Dev Setup**
 * https://code.visualstudio.com/docs/remote/remote-overview
 * https://uoftcoders.github.io/studyGroup/lessons/git/collaboration/lesson/
+* https://help.github.com/en/github/managing-large-files/what-is-my-disk-quota
 
 **OpenCV**
 * https://www.edureka.co/blog/python-opencv-tutorial/
