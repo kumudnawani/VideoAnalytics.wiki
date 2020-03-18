@@ -26,6 +26,7 @@ Welcome to the VideoAnalytics wiki!
 **OpenCV**
 * https://www.edureka.co/blog/python-opencv-tutorial/
 * https://docs.opencv.org/master/d9/df8/tutorial_root.html
+* https://www.dlology.com/blog/how-to-run-object-detection-and-segmentation-on-video-fast-for-free/
 
 **Models/Transfer Learning**
 * https://blog.athelas.com/a-brief-history-of-cnns-in-image-segmentation-from-r-cnn-to-mask-r-cnn-34ea83205de4
