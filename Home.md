@@ -20,6 +20,7 @@ Welcome to the VideoAnalytics wiki!
 
 **Dev Setup**
 * https://code.visualstudio.com/docs/remote/remote-overview
+* https://uoftcoders.github.io/studyGroup/lessons/git/collaboration/lesson/
 
 **OpenCV**
 * https://www.edureka.co/blog/python-opencv-tutorial/
