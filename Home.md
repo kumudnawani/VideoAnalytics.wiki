@@ -23,6 +23,11 @@ Welcome to the VideoAnalytics wiki!
 * https://uoftcoders.github.io/studyGroup/lessons/git/collaboration/lesson/
 * https://help.github.com/en/github/managing-large-files/what-is-my-disk-quota
 
+**GitHub**
+* https://youtu.be/w3jLJU7DT5E
+* https://product.hubspot.com/blog/git-and-github-tutorial-for-beginners
+* https://www.datacamp.com/courses/introduction-to-git-for-data-science
+
 **OpenCV**
 * https://www.edureka.co/blog/python-opencv-tutorial/
 * https://docs.opencv.org/master/d9/df8/tutorial_root.html
