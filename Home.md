@@ -13,6 +13,7 @@ Welcome to the VideoAnalytics wiki!
 * https://cloud.google.com/solutions/machine-learning/architecture-for-mlops-using-tfx-kubeflow-pipelines-and-cloud-build
 * https://towardsdatascience.com/getting-started-with-tensorflow-in-google-colaboratory-9a97458e1014
 * https://medium.com/deep-learning-turkey/google-colab-free-gpu-tutorial-e113627b9f5d
+* TFRecord : https://www.skcript.com/svr/why-every-tensorflow-developer-should-know-about-tfrecord/
 
 **Google Colab**
 * https://cloud.google.com/ai-platform/deep-learning-vm/docs/cloud-marketplace
