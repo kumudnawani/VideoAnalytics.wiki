@@ -49,5 +49,7 @@ Welcome to the VideoAnalytics wiki!
 * https://medium.com/datadriveninvestor/video-streaming-using-flask-and-opencv-c464bf8473d6
 * https://blog.miguelgrinberg.com/post/video-streaming-with-flask
 * https://docs.openvinotoolkit.org/2018_R5/_docs_MO_DG_prepare_model_convert_model_tf_specific_Convert_YOLO_From_Tensorflow.html
+
+**Object Detection References**
 * https://github.com/AlexeyAB/Yolo_mark
 * https://thecodemonk.in/software/object-detection-yolov3
