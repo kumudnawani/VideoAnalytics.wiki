@@ -44,3 +44,8 @@ Welcome to the VideoAnalytics wiki!
 
 **Project Document**
 * https://docs.google.com/document/d/1Kor5MMIQV-d6F30RAXR9MXwyfWTGoynChJEU9en4NU4/edit#
+
+**Video streaming in flask**
+* https://medium.com/datadriveninvestor/video-streaming-using-flask-and-opencv-c464bf8473d6
+* https://blog.miguelgrinberg.com/post/video-streaming-with-flask
+* https://docs.openvinotoolkit.org/2018_R5/_docs_MO_DG_prepare_model_convert_model_tf_specific_Convert_YOLO_From_Tensorflow.html
