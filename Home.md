@@ -53,3 +53,4 @@ Welcome to the VideoAnalytics wiki!
 **Object Detection References**
 * https://github.com/AlexeyAB/Yolo_mark
 * https://thecodemonk.in/software/object-detection-yolov3
+* https://github.com/ultralytics/yolov3/issues/102
